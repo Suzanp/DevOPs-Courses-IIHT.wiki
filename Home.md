@@ -4,12 +4,20 @@ Reasons to use GIT for DevOps.
 <p>
 DevOps is a practice that brings both the developers and operations together in a more effective manner. This is a software development method that stresses communication, collaboration and integration between software developers and operation teams for the better workflow of SDLC. <p>
 <p>
-The skilled specialists are receiving the maximum salary in this work culture due to their flawless decision-making capability and distinctive thinking practice. Sometimes even testing experts may also make some mistakes once in some time but this methodology increases the accuracy rate due to its communicative capabilities. One should be able to acquire best practical methods of knowledge to improve the subject knowledge abilities and this methodology may act as a hottest technical knowledge with better career opportunities with practical experience of the particular tool or technology. The ever demanding markets are looking for the professionals with [DevOps certification](http://www.devopsstack.iiht.com) as the chance of absorbing them continuing to grow in the next few years.
+The skilled specialists are receiving the maximum salary in this work culture due to their flawless decision-making capability and distinctive thinking practice. Sometimes even testing experts may also make some mistakes once in some time but this methodology increases the accuracy rate due to its communicative capabilities. One should be able to acquire best practical methods of knowledge to improve the subject knowledge abilities and this methodology may act as a hottest technical knowledge with better career opportunities with practical experience of the particular tool or technology. The ever demanding markets are looking for the professionals with 
+
+[DevOps certification](http://www.devopsstack.iiht.com)
+
+as the chance of absorbing them continuing to grow in the next few years.
 <p>
 What is Git and how it associates with this new technology?<p>
 <p>
 Git is the free open source tool designed to handle everything for speed and efficiency. Due to its open source platform it is easy to modify the source code as per the requirements. Git will act as a powerful platform for this work culture.
-There are numerous [Devops Training](http://www.devopsstack.iiht.com/) institutes that provide DevOps course modules for the working professionals who are passionate to upskill their skills where they will be trained on different tools including Git. The modes may be different such as online or classroom. One has to ensure this by doing a thorough research before joining the course.<p>
+There are numerous  
+
+[Devops Training](http://www.devopsstack.iiht.com/)  
+ 
+institutes that provide DevOps course modules for the working professionals who are passionate to upskill their skills where they will be trained on different tools including Git. The modes may be different such as online or classroom. One has to ensure this by doing a thorough research before joining the course.<p>
 Some of the exclusive features of Git are:<p>
 <p>
 Git for greater Speeds:<p>
